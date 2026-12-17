@@ -1,0 +1,10 @@
+# Raw inputs (uci exports, controller exports, IPAM) never belong in this repo
+raw/
+*.xlsx
+*.unf
+uci-export*
+unifi/
+
+# Editor and OS files
+.DS_Store
+*.swp
